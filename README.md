@@ -9,12 +9,7 @@ Features
 - Quit confirmation modal to prevent accidental exit.
 
 How to run
-1. Install Love2D: https://love2d.org
-2. Place optional audio files:
-   - assets/music/bgm.ogg
-   - assets/sfx/hit.wav
-   - assets/sfx/buy.wav
-3. Run with the love CLI or drag the project folder onto love.exe.
+- just install the realease and launch the PulseAim.exe
 
 Controls
 - Left click: hit targets / buy in shop
@@ -26,3 +21,4 @@ Controls
 
 License
 MIT
+
